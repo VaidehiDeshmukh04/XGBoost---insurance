@@ -1,0 +1,6 @@
+Flask
+gunicorn
+xgboost-cpu
+scikit-learn
+numpy
+pandas
